@@ -1,0 +1,26 @@
+[
+  {
+    "pipedriveKey": "name",
+    "inputKey": "fullName"
+  },
+  {
+    "pipedriveKey": "emails",
+    "inputKey": "contact.emails"
+  },
+  {
+    "pipedriveKey": "phones",
+    "inputKey": "contact.phones"
+  },
+  {
+    "pipedriveKey": "org_id",
+    "inputKey": "organizationId"
+  },
+  {
+    "pipedriveKey": "label",
+    "inputKey": "tags[0]"
+  },
+  {
+    "pipedriveKey": "visible_to",
+    "inputKey": "visibility"
+  }
+]

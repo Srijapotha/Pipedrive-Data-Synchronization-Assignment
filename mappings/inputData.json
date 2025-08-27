@@ -1,0 +1,19 @@
+{
+  "fullName": "Jake Peralta",
+  "contact": {
+    "emails": [
+      "jake.peralta@example.com",
+      "j.peralta@precinct99.com"
+    ],
+    "phones": [
+      "+1-555-0101",
+      "+1-555-0199"
+    ]
+  },
+  "organizationId": null,
+  "tags": [
+    "VIP",
+    "Brooklyn"
+  ],
+  "visibility": 3
+}
